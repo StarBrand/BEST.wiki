@@ -1,0 +1,1 @@
+In order to make queries of the taxonomy of found species, NCBI database is storage locally by using `taxizedb` R package. This script is found on `management/taxonomy_db.R`, this print the location of `sql` file.

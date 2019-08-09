@@ -1,0 +1,1 @@
+In this section are instructions about the management of the site. Such as download and generate important files.
